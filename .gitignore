@@ -1,0 +1,65 @@
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+gateway/node_modules/
+
+# Logs
+*.log
+logs/
+gateway/*.log
+
+# Docker volumes
+data/
+shared-data/
+mindsdb-config/
+obsidian-vault/
+sandbox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database dumps
+*.sql
+*.dump
+
+# Backups
+*.backup
+*.tar.gz
+backup/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Test
+test-results/
+playwright-report/
